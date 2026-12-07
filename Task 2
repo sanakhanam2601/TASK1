@@ -1,0 +1,31 @@
+CREATE DATABASE company_db;
+
+USE company_db;
+
+CREATE TABLE employees (
+    employee_id INT PRIMARY KEY AUTO_INCREMENT,
+    employee_name VARCHAR(100),
+    designation VARCHAR(50),
+    department VARCHAR(50),
+    salary DECIMAL(10,2),
+    joining_date DATE
+);
+
+
+INSERT INTO employees
+(employee_name, designation, department, salary, joining_date)
+VALUES
+('Rahul', 'Manager', 'IT', 65000, '2023-05-10'),
+('Sneha', 'Developer', 'IT', 45000, '2024-02-15'),
+('Arun', 'HR Executive', 'HR', 35000, '2023-08-20'),
+('Priya', 'Accountant', 'Finance', 50000, '2024-03-12'),
+('Kiran', 'Tester', 'IT', 40000, '2022-11-05'),
+('Anjali', 'HR Manager', 'HR', 60000, '2024-06-01'),
+('David', 'Accountant', 'Finance', 55000, '2023-01-18'),
+('Bala', 'Designer', 'Design', 30000, '2025-01-10'),
+('Suresh', 'Developer', 'IT', 75000, '2022-07-25'),
+('Divya', 'Analyst', 'Finance', 42000, '2025-04-15');
+
+
+SELECT * FROM employees;
+

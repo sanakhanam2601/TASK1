@@ -1,0 +1,30 @@
+CREATE DATABASE student_db;
+
+USE student_db;
+
+CREATE TABLE students (
+    student_id INT PRIMARY KEY AUTO_INCREMENT,
+    student_name VARCHAR(100),
+    email VARCHAR(100) UNIQUE,
+    department VARCHAR(50),
+    age INT,
+    marks DECIMAL(5,2)
+);
+
+
+
+INSERT INTO students (student_name, email, department, age, marks)
+VALUES
+('Arun', 'arun@gmail.com', 'CSE', 20, 85.50),
+('Bala', 'bala@gmail.com', 'ECE', 21, 78.00),
+('Anitha', 'anitha@gmail.com', 'CSE', 19, 92.00),
+('David', 'david@gmail.com', 'IT', 22, 65.50),
+('Priya', 'priya@gmail.com', 'ECE', 20, 88.00),
+('Kiran', 'kiran@gmail.com', 'CSE', 21, 72.00),
+('Akhil', 'akhil@gmail.com', 'IT', 18, 95.00),
+('Sneha', 'sneha@gmail.com', 'CSE', 22, 59.00),
+('Rahul', 'rahul@gmail.com', 'MECH', 20, 81.00),
+('Anjali', 'anjali@gmail.com', 'IT', 19, 68.50);
+
+
+SELECT * FROM students;
